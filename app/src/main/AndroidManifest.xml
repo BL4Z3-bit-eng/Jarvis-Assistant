@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.example.jarvisassistant">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- ভয়েস শোনার ও ইন্টারনেটের অনুমতি -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
 
     <application
         android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
         android:label="JARVIS AI"
         android:theme="@style/Theme.MaterialComponents.DayNight.DarkActionBar">
 
@@ -22,7 +19,6 @@
             </intent-filter>
         </activity>
 
-        <!-- অটোমেশন সার্ভিস (যা অন্য অ্যাপ নিয়ন্ত্রণ করবে) -->
         <service
             android:name=".JarvisAccessibilityService"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
